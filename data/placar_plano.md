@@ -23,7 +23,7 @@
 | 20/11 | HBAR | short | 0,0527 | 0,0546 | 0,05005 | 0,04146 | Ambíguo (acionamento e saída na mesma vela (5m)) | 0R |
 | 21/11 | DOGE | short | 0,0561 | 0,0577 | 0,05077 | 0,04297 | Ambíguo (acionamento e saída na mesma vela (5m)) | 0R |
 | 23/11 | SOL | short | 72,5 | 73,7 | 70,9 | 69,9 | Stop | -1,00R |
-| 23/11 | SOL | short | 72,9 | 74 | 69,89 | 66,82 | Aberto | 0R |
+| 23/11 | SOL | short | 72,9 | 74 | 69,89 | 66,82 | Alvo 1 | +2,74R |
 | 23/11 | AAVE | short | 98,4 | 100,5 | 95,56 | 91,09 | Alvo 2 | +3,48R |
 | 24/11 | ZEC | short | 775 | 812 | 704,88 | 679,48 | Alvo 2 | +2,58R |
 | 24/11 | NEAR | short | 2,95 | 3,08 | 2,789 | 2,55 | Stop | -1,00R |
@@ -31,7 +31,7 @@
 | 25/11 | ETH | short | 1.700 | 1.745 | 1.640 | 1.609 | Stop | -1,00R |
 | 26/11 | ZEC | short | 705 | 750 | 662,62 | — | Stop | -1,00R |
 
-- Papel (separado do Geral): 20 acionados (19 encerrados, 1 abertos); alvo 1: 42%; stop: 58%; R médio por setup: +0,18R; soma: +3,47R
+- Papel (separado do Geral): 20 acionados (20 encerrados, 0 abertos); alvo 1: 45%; stop: 55%; R médio por setup: +0,31R; soma: +6,21R
 
 ## Plano de recuperação (trades reais BloFin)
 
