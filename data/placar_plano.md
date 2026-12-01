@@ -23,7 +23,7 @@
 | 20/11 | HBAR | short | 0,0527 | 0,0546 | 0,05005 | 0,04146 | Ambíguo (acionamento e saída na mesma vela (5m)) | 0R |
 | 21/11 | DOGE | short | 0,0561 | 0,0577 | 0,05077 | 0,04297 | Ambíguo (acionamento e saída na mesma vela (5m)) | 0R |
 | 23/11 | SOL | short | 72,5 | 73,7 | 70,9 | 69,9 | Stop | -1,00R |
-| 23/11 | SOL | short | 72,9 | 74 | 69,89 | 66,82 | Alvo 1 | +2,74R |
+| 23/11 | SOL | short | 72,9 | 74 | 69,89 | 66,82 | Alvo 1 (depois voltou à entrada em 30/11 e bateu o stop em 30/11) | +2,74R |
 | 23/11 | AAVE | short | 98,4 | 100,5 | 95,56 | 91,09 | Alvo 2 | +3,48R |
 | 24/11 | ZEC | short | 775 | 812 | 704,88 | 679,48 | Alvo 2 | +2,58R |
 | 24/11 | NEAR | short | 2,95 | 3,08 | 2,789 | 2,55 | Stop | -1,00R |
