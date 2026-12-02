@@ -1,6 +1,6 @@
-# Trades do Discord – 02/12/2026 (12:00 BRT)
+# Trades do Discord – 02/12/2026 (19:00 BRT)
 
-Preços: BTC 59.332, ETH 1.662, SOL 71,90, CAKE 1,545, PAXG 3.646, XRP 0,9349, XAG 44,67
+Preços: BTC 59.292, ETH 1.662, SOL 71,90, CAKE 1,537, PAXG 3.653, XRP 0,9332, XAG 44,60
 
 ## CobraTrades (#VIP-trades, Adaśko VIP e vip-cobra-updates)
 
@@ -121,6 +121,9 @@ Preços: BTC 59.332, ETH 1.662, SOL 71,90, CAKE 1,545, PAXG 3.646, XRP 0,9349, X
 
 ## Leitura conjunta
 
+- 02/12 19h: nenhum trade novo nem mudança de bolinha. Cobra (VIP-trades, Adaśko, vip-cobra-updates) e Jayson sem posts depois do meio-dia (Jayson último 11h42).
+- MUDANÇA: no CAKE (long aberto) o Range deviation do 1h ficou AZUL na vela atual (~19h), preço abaixo da fita de EMAs — esticado para baixo: não vender/não realizar no fundo, apoia o long, mas sem gatilho (falta voltar para cima da fita). CAKE 4h neutro, na borda de baixo. BTC (1h AZUL, 4h neutro, abaixo da fita), XRP (1h AZUL, 4h neutro) e prata (1h/4h VERMELHO, acima da fita) iguais ao meio-dia.
+- Preços desde 12h: BTC 58.973–60.199 (≈59.292), CAKE 1,527–1,557, XRP 0,929–0,944, PAXG 3.630–3.662. Nenhuma entrada, stop ou alvo tocado (Long 1 do Jayson ≈57.364 segue pendente). Placar: nada novo. Alertas TV: nenhum novo.
 - 02/12 12h: 1 trade novo no placar — Jayson 'Long 1' de hoje (BTC long ≈57.364 / stop ≈56.235 / alvo ≈66.065, níveis aproximados do gráfico). Ele substitui o Long 1 de 30/11 (≈57.812), que nunca acionou e sai do placar como cancelado (0R). O 'Long 2' das 11h28 é a mesma caixa funda de 30/11 (≈55.053), já no placar.
 - Cobra: nenhuma bolinha mudou. Ouro (long aberto) ganhou alvos: 3.784 (resistência menor) e 3.835; S&P short macro: ações seguram forte, mas nova máxima não é o cenário base dele. Adaśko só relatório diário (medo extremo, 10–12).
 - Preços desde ontem 19h: BTC 59.232–60.751 (≈59.332), CAKE 1,542–1,586, XRP 0,934–0,958, PAXG 3.569–3.685. Nenhuma entrada, stop ou alvo tocado.
