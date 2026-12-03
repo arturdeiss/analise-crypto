@@ -114,5 +114,6 @@
 | 26/11 | ZEC | short | 695,8 | 723,63 | 640,14 | — | 19h–20h | Stop | -1,00R |
 | 27/11 | NEAR | long | 3,124 | 3,07 | 3,232 | — | 06h–07h | Stop | -1,00R |
 | 29/11 | ETH | short | 1.640 | 1.656,92 | 1.623,08 | 1.606,16 | 05h–09h | Stop | -1,00R |
+| 30/11 | ETH | long | 1.698,5 | 1.617,4 | 1.779,6 | 1.860,7 | 21h–01h | Aberto | 0R |
 
-- Flips (geral, separado do Placar principal): 110 acionados (110 encerrados, 0 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,08R; soma: -9,26R
+- Flips (geral, separado do Placar principal): 111 acionados (110 encerrados, 1 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,08R; soma: -9,26R
