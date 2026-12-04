@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 04/12 12:20. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 04/12 19:13. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -37,10 +37,10 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 23/11 | BTC | short | 63.674 | 65.600 | 61.200 | 55.000 | 1,28R | 4,50R | Alvo 2 | +4,50R | Cobra postou 10h52 (limite 63.674), "Filled" 11h01; Binance tocou a entrada 10h59; 03/12 06h55 "TP hit" (~52,3k), fechou 65% do que restava; 03/12 21h11 fechou o resto após fechamento diário acima (encerrado com lucro) |
 | 24/11 | BTC | long | 59.750 | 57.911 | 63.650 | 73.030 | 2,12R | 7,22R | Stop | -1,00R | — |
 | 25/11 | PAXG | long | 3.441 | 3.236 | — | — | — | — | Aberto | 0R | — |
-| 03/12 | BTC | long | ≈52.627 | ≈49.520 | ≈58.747 | ≈72.913 | 1,97R | 6,53R | Aberto | 0R | níveis do gráfico (aprox.); 04/12 10h54 segue segurando até o fechamento semanal (gráfico novo ≈52.808 / stop 50.740 / alvo ≈66.243) |
+| 03/12 | BTC | long | ≈52.627 | ≈49.520 | ≈58.747 | ≈72.913 | 1,97R | 6,53R | Stop | -1,00R | níveis do gráfico (aprox.); 04/12 10h54 segue segurando até o fechamento semanal (gráfico novo ≈52.808 / stop 50.740 / alvo ≈66.243) |
 
-- Total no registro: 32 (Não acionado: 2; Aberto: 3; Alvo 1: 4; Alvo 2: 1; Stop: 16; Expirado: 4; Cancelado: 2)
-- Geral: 24 acionados (21 encerrados, 3 abertos); alvo 1: 24%; stop: 76%; R médio por setup: +0,25R; soma: +5,23R
+- Total no registro: 32 (Não acionado: 2; Aberto: 2; Alvo 1: 4; Alvo 2: 1; Stop: 17; Expirado: 4; Cancelado: 2)
+- Geral: 24 acionados (22 encerrados, 2 abertos); alvo 1: 23%; stop: 77%; R médio por setup: +0,19R; soma: +4,23R
 
 ## Placar Jayson Casper
 
@@ -115,7 +115,8 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 23/11 | BTC | long | papel | Scalp long (23/11 13h48) e outro long por CDW (23/11 17h17) — sem níveis |
 | 25/11 | BTC | long | papel | Scalp long no CDW local / golden pocket (25/11 10h33) — sem níveis |
 | 03/12 | BTC | long | papel | Long a mercado (03/12 10h47) — CDW no nmPOC + bull divs LTF; TP1 sugerido 11h14 |
+| 04/12 | BTC | long | papel | Scalp long no nwPOC (04/12 17h35) — TP1 já realizado, resto correndo |
 
-- 7 post(s) sem entrada e stop legíveis (nada inventado; ficam fora da soma de R).
+- 8 post(s) sem entrada e stop legíveis (nada inventado; ficam fora da soma de R).
 
 *Sem alvo postado, o trade fica Aberto até o stop. Cancelado = o autor desistiu ou disse que a ordem foi front-runada antes da entrada (0R). Ativos sem par spot na Binance nem na Gate.io (S&P) ficam de fora. Trades sem níveis legíveis aparecem só na lista «Sem níveis» e não entram no R. Níveis lidos do gráfico (aprox.) entram no placar e na soma, com ≈.*
