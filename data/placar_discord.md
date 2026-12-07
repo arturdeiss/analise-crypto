@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 06/12 19:33. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 07/12 12:37. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -38,11 +38,12 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 24/11 | BTC | long | 59.750 | 57.911 | 63.650 | 73.030 | 2,12R | 7,22R | Stop | -1,00R | — |
 | 25/11 | PAXG | long | 3.441 | 3.236 | — | — | — | — | Aberto | 0R | — |
 | 03/12 | BTC | long | ≈52.627 | ≈49.520 | ≈58.747 | ≈72.913 | 1,97R | 6,53R | Stop | -1,00R | níveis do gráfico (aprox.); 04/12 10h54 segue segurando até o fechamento semanal (gráfico novo ≈52.808 / stop 50.740 / alvo ≈66.243); canal virou 🔴 em 05/12 (encerrado no stop após BTC furar 49.520 em 04/12 ~17h30) |
-| 06/12 | BTC | short | ≈46.690 | ≈48.600 | ≈44.200 | — | 1,30R | 1,30R | Aberto | 0R | níveis do gráfico (aprox.) |
+| 06/12 | BTC | short | ≈46.690 | ≈48.600 | ≈44.200 | — | 1,30R | 1,30R | Stop | -1,00R | Cobra: "First trade got stopped at entry" (07/12 07h36) — stop movido para a entrada |
+| 06/12 | BTC | short | ≈48.149 | ≈49.169 | ≈44.200 | — | 3,87R | 3,87R | Aberto | 0R | níveis do gráfico (aprox.) |
 | 06/12 | ETH | short | ≈1.528 | ≈1.628 | ≈1.432 | — | 0,96R | 0,96R | Não acionado | 0R | níveis do gráfico (aprox.) |
 
-- Total no registro: 34 (Não acionado: 3; Aberto: 2; Alvo 1: 4; Alvo 2: 1; Stop: 18; Expirado: 4; Cancelado: 2)
-- Geral: 25 acionados (23 encerrados, 2 abertos); alvo 1: 22%; stop: 78%; R médio por setup: +0,14R; soma: +3,23R
+- Total no registro: 35 (Não acionado: 3; Aberto: 2; Alvo 1: 4; Alvo 2: 1; Stop: 19; Expirado: 4; Cancelado: 2)
+- Geral: 26 acionados (24 encerrados, 2 abertos); alvo 1: 21%; stop: 79%; R médio por setup: +0,09R; soma: +2,23R
 
 ## Placar Jayson Casper
 
@@ -102,8 +103,9 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 30/11 | BTC | long | papel | ≈57.812,5 | ≈56.156,3 | ≈66.939 | — | 5,51R | 5,51R | Cancelado | 0R | níveis do gráfico (aprox.). Substituído em 02/12 11h26 pelo novo Long 1 (≈57.364); nunca acionado. |
 | 30/11 | BTC | short | papel | ≈65.985,2 | ≈67.934,9 | ≈54.771,9 | — | 5,75R | 5,75R | Expirado | 0R | níveis do gráfico (aprox.) |
 | 02/12 | BTC | long | papel | ≈57.364,2 | ≈56.235 | ≈66.064,7 | — | 7,71R | 7,71R | Stop | -1,00R | níveis do gráfico (aprox.) |
+| 07/12 | BTC | short | papel | ≈48.875 | ≈50.199 | ≈44.490 | — | 3,31R | 3,31R | Não acionado | 0R | níveis do gráfico (aprox.) |
 
-- Total no registro: 54 (Não acionado: 7; Alvo 1: 7; Alvo 2: 2; Stop: 27; Expirado: 7; Cancelado: 2; Ambíguo: 2)
+- Total no registro: 55 (Não acionado: 8; Alvo 1: 7; Alvo 2: 2; Stop: 27; Expirado: 7; Cancelado: 2; Ambíguo: 2)
 - Geral: 36 acionados (36 encerrados, 0 abertos); alvo 1: 25%; stop: 75%; R médio por setup: +0,51R; soma: +18,49R
 
 ### Sem níveis (não entram no R) — Jayson Casper
@@ -118,7 +120,9 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 25/11 | BTC | long | papel | Scalp long no CDW local / golden pocket (25/11 10h33) — sem níveis |
 | 03/12 | BTC | long | papel | Long a mercado (03/12 10h47) — CDW no nmPOC + bull divs LTF; TP1 sugerido 11h14 |
 | 04/12 | BTC | long | papel | Scalp long no nwPOC (04/12 17h35) — TP1 já realizado, resto correndo |
+| 07/12 | BTC | short | papel | Short 2 (07/12 11h55, 1h) — 'Hidden Bear Div 4h / Bear Div 1h 24m 12m 6m' |
+| 07/12 | BTC | long | papel | Zonas de repique (07/12 11h46) — sem setup, "jogar de ouvido" |
 
-- 8 post(s) sem entrada e stop legíveis (nada inventado; ficam fora da soma de R).
+- 10 post(s) sem entrada e stop legíveis (nada inventado; ficam fora da soma de R).
 
 *Sem alvo postado, o trade fica Aberto até o stop. Cancelado = o autor desistiu ou disse que a ordem foi front-runada antes da entrada (0R). Ativos sem par spot na Binance nem na Gate.io (S&P) ficam de fora. Trades sem níveis legíveis aparecem só na lista «Sem níveis» e não entram no R. Níveis lidos do gráfico (aprox.) entram no placar e na soma, com ≈.*
