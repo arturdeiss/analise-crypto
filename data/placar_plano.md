@@ -30,8 +30,9 @@
 | 24/11 | TAO | short | 186 | 193,5 | 179,1 | 165,4 | Alvo 2 | +2,75R |
 | 25/11 | ETH | short | 1.700 | 1.745 | 1.640 | 1.609 | Stop | -1,00R |
 | 26/11 | ZEC | short | 705 | 750 | 662,62 | — | Stop | -1,00R |
+| 27/11 | AAVE | long | 95,17 | 91,9 | 101,7 | — | Stop | -1,00R |
 
-- Papel (separado do Geral): 20 acionados (20 encerrados, 0 abertos); alvo 1: 45%; stop: 55%; R médio por setup: +0,40R; soma: +8,03R
+- Papel (separado do Geral): 21 acionados (21 encerrados, 0 abertos); alvo 1: 43%; stop: 57%; R médio por setup: +0,33R; soma: +7,03R
 
 ## Plano de recuperação (trades reais BloFin)
 

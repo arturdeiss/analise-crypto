@@ -113,7 +113,8 @@
 | 15/11 | BTC | short | 64.600,9 | 66.330,4 | 62.006 | 58.086,4 | 13h–14h | Alvo 2 | +3,77R |
 | 26/11 | ZEC | short | 695,8 | 723,63 | 640,14 | — | 19h–20h | Stop | -1,00R |
 | 27/11 | NEAR | long | 3,124 | 3,07 | 3,232 | — | 06h–07h | Stop | -1,00R |
+| 28/11 | DOGE | long | 0,05674 | 0,05632 | 0,05758 | — | 08h–09h | Stop | -1,00R |
 | 29/11 | ETH | short | 1.640 | 1.656,92 | 1.623,08 | 1.606,16 | 05h–09h | Stop | -1,00R |
 | 30/11 | ETH | long | 1.698,5 | 1.617,4 | 1.779,6 | 1.860,7 | 21h–01h | Stop | -1,00R |
 
-- Flips (geral, separado do Placar principal): 111 acionados (111 encerrados, 0 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,09R; soma: -10,26R
+- Flips (geral, separado do Placar principal): 112 acionados (112 encerrados, 0 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,10R; soma: -11,26R
