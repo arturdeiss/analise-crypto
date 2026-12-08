@@ -49,5 +49,6 @@
 | 26/11 15:10 | SUI | long | 0,6676 | 0,6483 | 0,7047 | Stop (na entrada) | -0,04R |
 | 27/11 21:25 | TAO | long | 186,51 | 179,9 | 200,3 | Stop | -1,06R |
 | 02/12 21:08 | ETH | long | 1.698,5 | 1.617,4 | 1.779,6 | Encerrado (manual) | -0,63R |
+| 08/12 11:47 | ETH | long | 1.454,49 | 1.423,09 | 1.485,89 | Stop | -1,04R |
 
-- Reais (separado do Geral): 9 trades, 9 encerrados, soma -4,03R
+- Reais (separado do Geral): 10 trades, 10 encerrados, soma -5,07R
