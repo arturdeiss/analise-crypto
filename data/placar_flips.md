@@ -116,5 +116,6 @@
 | 28/11 | DOGE | long | 0,05674 | 0,05632 | 0,05758 | — | 08h–09h | Stop | -1,00R |
 | 29/11 | ETH | short | 1.640 | 1.656,92 | 1.623,08 | 1.606,16 | 05h–09h | Stop | -1,00R |
 | 30/11 | ETH | long | 1.698,5 | 1.617,4 | 1.779,6 | 1.860,7 | 21h–01h | Stop | -1,00R |
+| 08/12 | ETH | long | 1.454,49 | 1.423,09 | 1.485,89 | 1.517,29 | 05h–09h | Aberto | 0R |
 
-- Flips (geral, separado do Placar principal): 112 acionados (112 encerrados, 0 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,10R; soma: -11,26R
+- Flips (geral, separado do Placar principal): 113 acionados (112 encerrados, 1 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,10R; soma: -11,26R
