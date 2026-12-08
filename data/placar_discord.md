@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 07/12 19:32. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 08/12 12:28. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -39,7 +39,7 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 25/11 | PAXG | long | 3.441 | 3.236 | — | — | — | — | Aberto | 0R | — |
 | 03/12 | BTC | long | ≈52.627 | ≈49.520 | ≈58.747 | ≈72.913 | 1,97R | 6,53R | Stop | -1,00R | níveis do gráfico (aprox.); 04/12 10h54 segue segurando até o fechamento semanal (gráfico novo ≈52.808 / stop 50.740 / alvo ≈66.243); canal virou 🔴 em 05/12 (encerrado no stop após BTC furar 49.520 em 04/12 ~17h30) |
 | 06/12 | BTC | short | ≈46.690 | ≈48.600 | ≈44.200 | — | 1,30R | 1,30R | Stop | -1,00R | Cobra: "First trade got stopped at entry" (07/12 07h36) — stop movido para a entrada |
-| 06/12 | BTC | short | ≈48.149 | ≈49.169 | ≈44.200 | — | 3,87R | 3,87R | Aberto | 0R | Cobra: 2ª entrada ≈48.150, 10% realizado e stop na entrada (09h28); stop na entrada tocado 07/12 15h19 (máx. 48.267) — ≈+0,1R mecânico, Cobra ainda não confirmou |
+| 06/12 | BTC | short | ≈48.149 | ≈49.169 | ≈44.200 | — | 3,87R | 3,87R | Aberto | 0R | Cobra: "I got stopped at entry" (08/12 11h26) — 10% realizado antes (09h28 de 07/12); ≈+0,1R |
 | 06/12 | ETH | short | ≈1.528 | ≈1.628 | ≈1.432 | — | 0,96R | 0,96R | Não acionado | 0R | níveis do gráfico (aprox.) |
 
 - Total no registro: 35 (Não acionado: 3; Aberto: 2; Alvo 1: 4; Alvo 2: 1; Stop: 19; Expirado: 4; Cancelado: 2)
