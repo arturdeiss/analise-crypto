@@ -9,6 +9,7 @@ Relatório diário dos trades do Discord (CobraTrades e Jayson Casper), ao meio-
 
 | Data | Resumo | HTML | PDF | Discord |
 |---|---|---|---|---|
+| 2026-12-09 | - | - | - | [ver](https://htmlpreview.github.io/?https://github.com/arturdeiss/analise-crypto/blob/main/relatorios/2026-12-09/discord.html) · [html](relatorios/2026-12-09/discord.html) |
 | 2026-12-08 | - | - | - | [ver](https://htmlpreview.github.io/?https://github.com/arturdeiss/analise-crypto/blob/main/relatorios/2026-12-08/discord.html) · [html](relatorios/2026-12-08/discord.html) |
 | 2026-12-07 | [texto](relatorios/2026-12-07/resumo.md) | [html](relatorios/2026-12-07/resumo.html) | - | [ver](https://htmlpreview.github.io/?https://github.com/arturdeiss/analise-crypto/blob/main/relatorios/2026-12-07/discord.html) · [html](relatorios/2026-12-07/discord.html) |
 | 2026-12-06 | [texto](relatorios/2026-12-06/resumo.md) | [html](relatorios/2026-12-06/resumo.html) | - | [ver](https://htmlpreview.github.io/?https://github.com/arturdeiss/analise-crypto/blob/main/relatorios/2026-12-06/discord.html) · [html](relatorios/2026-12-06/discord.html) |
