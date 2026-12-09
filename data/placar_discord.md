@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 09/12 12:18. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 09/12 19:22. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -41,9 +41,10 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 06/12 | BTC | short | ≈46.690 | ≈48.600 | ≈44.200 | — | 1,30R | 1,30R | Stop | -1,00R | Cobra: "First trade got stopped at entry" (07/12 07h36) — stop movido para a entrada |
 | 06/12 | BTC | short | ≈48.149 | ≈49.169 | ≈44.200 | — | 3,87R | 3,87R | Stop | -1,00R | Cobra: "I got stopped at entry" (08/12 11h26) — 10% realizado antes (09h28 de 07/12); ≈+0,1R |
 | 06/12 | ETH | short | ≈1.528 | ≈1.628 | ≈1.432 | — | 0,96R | 0,96R | Aberto | 0R | níveis do gráfico (aprox.) |
-| 09/12 | BTC | short | ≈51.787 | ≈54.163 | ≈40.501 | — | 4,75R | 4,75R | Não acionado | 0R | níveis do gráfico (aprox.) |
+| 09/12 | BTC | short | ≈51.630 | ≈53.500 | ≈47.900 | ≈44.800 | 1,99R | 3,65R | Não acionado | 0R | Cobra 17h09: ENTRY 51630 / SL 53500 / TP1 47900 / TP2 44800 |
+| 09/12 | BTC | short | ≈51.787 | ≈54.163 | ≈40.501 | — | 4,75R | 4,75R | Cancelado | 0R | níveis do gráfico (aprox.) — substituídos pelos níveis em texto 17h09 (51.630/53.500/47.900/44.800) antes de acionar |
 
-- Total no registro: 36 (Não acionado: 3; Aberto: 2; Alvo 1: 4; Alvo 2: 1; Stop: 20; Expirado: 4; Cancelado: 2)
+- Total no registro: 37 (Não acionado: 3; Aberto: 2; Alvo 1: 4; Alvo 2: 1; Stop: 20; Expirado: 4; Cancelado: 3)
 - Geral: 27 acionados (25 encerrados, 2 abertos); alvo 1: 20%; stop: 80%; R médio por setup: +0,05R; soma: +1,23R
 
 ## Placar Jayson Casper
@@ -108,11 +109,11 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 09/12 | BTC | long | papel | ≈44.333 | ≈42.537 | ≈55.091 | — | 5,99R | 5,99R | Não acionado | 0R | níveis do gráfico (aprox.) |
 | 09/12 | BTC | long | papel | ≈45.990–46.008 | ≈45.018 | ≈51.347 | — | 5,39R | 5,39R | Não acionado | 0R | níveis do gráfico (aprox.) |
 | 09/12 | BTC | long | papel | ≈47.568 | ≈46.652 | ≈51.347 | — | 4,13R | 4,13R | Não acionado | 0R | níveis do gráfico (aprox.) |
-| 09/12 | BTC | short | papel | ≈50.196 | ≈53.724 | ≈44.311 | — | 1,67R | 1,67R | Não acionado | 0R | níveis do gráfico (aprox.) |
+| 09/12 | BTC | short | papel | ≈50.196 | ≈53.724 | ≈44.311 | — | 1,67R | 1,67R | Aberto | 0R | níveis do gráfico (aprox.) |
 | 09/12 | BTC | short | papel | ≈54.969 | ≈58.830 | ≈43.014 | — | 3,10R | 3,10R | Não acionado | 0R | níveis do gráfico (aprox.) |
 
-- Total no registro: 60 (Não acionado: 12; Alvo 1: 7; Alvo 2: 2; Stop: 28; Expirado: 7; Cancelado: 2; Ambíguo: 2)
-- Geral: 37 acionados (37 encerrados, 0 abertos); alvo 1: 24%; stop: 76%; R médio por setup: +0,47R; soma: +17,49R
+- Total no registro: 60 (Não acionado: 11; Aberto: 1; Alvo 1: 7; Alvo 2: 2; Stop: 28; Expirado: 7; Cancelado: 2; Ambíguo: 2)
+- Geral: 38 acionados (37 encerrados, 1 abertos); alvo 1: 24%; stop: 76%; R médio por setup: +0,47R; soma: +17,49R
 
 ### Sem níveis (não entram no R) — Jayson Casper
 
