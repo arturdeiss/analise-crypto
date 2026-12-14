@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 14/12 19:10. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 14/12 19:20. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -44,9 +44,9 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 09/12 | BTC | short | ≈51.630 | ≈53.500 | ≈47.900 | ≈44.800 | 1,99R | 3,65R | Não acionado | 0R | Cobra 17h09: ENTRY 51630 / SL 53500 / TP1 47900 / TP2 44800 |
 | 09/12 | BTC | short | ≈51.787 | ≈54.163 | ≈40.501 | — | 4,75R | 4,75R | Cancelado | 0R | níveis do gráfico (aprox.) — substituídos pelos níveis em texto 17h09 (51.630/53.500/47.900/44.800) antes de acionar |
 | 10/12 | BTC | long | ≈45.000–45.500 | ≈43.072 | ≈51.634 | — | 2,53R | 2,53R | Cancelado | 0R | níveis do gráfico 4h (aprox.) — substituídos pelos níveis exatos de 11/12 11h59 (45.010 / SL 43.700) antes de acionar |
-| 11/12 | BTC | long | ≈45.010 | ≈43.700 | ≈51.695 | — | 5,10R | 5,10R | Não acionado | 0R | Cobra 11/12 11h59: Entry at median line 45010 / SL 43700; alvo ≈51.695 lido do gráfico 4h |
+| 11/12 | BTC | long | ≈45.010 | ≈43.700 | ≈51.695 | — | 5,10R | 5,10R | Cancelado | 0R | Cobra 14/12 09h59: tirou a ordem limite antes de acionar; espera long na linha mediana |
 
-- Total no registro: 39 (Não acionado: 4; Aberto: 1; Alvo 1: 5; Alvo 2: 1; Stop: 20; Expirado: 4; Cancelado: 4)
+- Total no registro: 39 (Não acionado: 3; Aberto: 1; Alvo 1: 5; Alvo 2: 1; Stop: 20; Expirado: 4; Cancelado: 5)
 - Geral: 27 acionados (26 encerrados, 1 abertos); alvo 1: 23%; stop: 77%; R médio por setup: +0,08R; soma: +2,19R
 
 ## Placar Jayson Casper
