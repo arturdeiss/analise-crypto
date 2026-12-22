@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 22/12 19:07. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 22/12 19:18. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -48,8 +48,9 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 15/12 | BTC | long | ≈44.209 | ≈43.370 | ≈45.838 | ≈51.766 | 1,94R | 9,01R | Alvo 1 | +1,94R | limite 44.209 (50%) 03h10 + 25% a mercado 03h14; TP1 45.838 batido 09h58 (30% realizado); alvo final ≈51.766 do gráfico; 16h27 próximo alvo 48.497 / 51.766; 15/12 21h15 saiu do restante no preço de entrada (zero a zero) |
 | 16/12 | BTC | long | ≈44.070,7 | ≈43.400 | — | — | — | — | Stop | -1,00R | a mercado 09h13 com 20% do tamanho (preço não postado; ≈ Binance); SL 43.400; Cobra: estopado 11h55, pequena perda |
 | 18/12 | ETH | short | ≈1.596,44 | ≈1.726,94 | ≈1.240,75 | — | 2,73R | 2,73R | Não acionado | 0R | níveis do gráfico (aprox.) |
+| 22/12 | NEAR | long | ≈2,068 | ≈1,981 | ≈3,019 | — | 10,93R | 10,93R | Não acionado | 0R | novo trade aberto 22/12 17h57–18h24 (🟢near); níveis do gráfico 1W/4h Binance (≈2,068 | SL ≈1,981 | TP ≈3,019) |
 
-- Total no registro: 42 (Não acionado: 3; Aberto: 1; Alvo 1: 6; Alvo 2: 1; Stop: 21; Expirado: 4; Cancelado: 6)
+- Total no registro: 43 (Não acionado: 4; Aberto: 1; Alvo 1: 6; Alvo 2: 1; Stop: 21; Expirado: 4; Cancelado: 6)
 - Geral: 29 acionados (28 encerrados, 1 abertos); alvo 1: 25%; stop: 75%; R médio por setup: +0,11R; soma: +3,13R
 
 ## Placar Jayson Casper
@@ -123,15 +124,15 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 14/12 | BTC | short | papel | ≈55.567 | ≈59.999 | ≈39.127 | — | 3,71R | 3,71R | Não acionado | 0R | níveis do gráfico (aprox.) |
 | 15/12 | BTC | long | papel | ≈43.630 | ≈42.617 | ≈48.600 | — | 4,91R | 4,91R | Stop | -1,00R | níveis do gráfico (aprox.); acionou 16/12 ~06h |
 | 15/12 | BTC | long | papel | ≈44.834 | ≈44.100 | ≈46.936 | — | 2,86R | 2,86R | Stop | -1,00R | níveis do gráfico (aprox.); Jayson entrou 15/12 11h50; TP1 parcial 15h09 no golden pocket local (~45,8 mil) e stop no zero a zero; resto saiu no zero a zero (BTC abaixo de 44.834 em 15/12 ~20h) |
-| 16/12 | BTC | long | papel | ≈42.998 | ≈41.890,7 | ≈48.826 | — | 5,26R | 5,26R | Aberto | 0R | níveis do gráfico (aprox.) |
+| 16/12 | BTC | long | papel | ≈42.998 | ≈41.890,7 | ≈48.826 | — | 5,26R | 5,26R | Alvo 1 | +5,26R | níveis do gráfico (aprox.) |
 | 18/12 | BTC | long | papel | ≈43.983,5 | ≈43.780 | ≈45.676,1 | — | 8,32R | 8,32R | Alvo 1 | +8,32R | Entrou a mercado 11h11 (≈43.983,5); parcial no VWAP (~45.000) 11h43; SL movido para a entrada (≈43.972,5) 11h45 ("locked in a winner"). |
 | 21/12 | BTC | long | papel | ≈43.732 | ≈42.998 | ≈47.732,4 | — | 5,45R | 5,45R | Não acionado | 0R | níveis do gráfico (aprox.) |
-| 21/12 | BTC | long | papel | ≈44.624,2 | ≈44.126,2 | ≈47.984,5 | — | 6,75R | 6,75R | Alvo 1 | +6,75R | níveis do gráfico (aprox.); Jayson entrou 21/12 17h29; TP1 50% 18h06; parcial 21/12 23h47 (restam ~30%); nova parcial 22/12 17h31 (≈46.401,3), alvos seguem 48k e 55k |
-| 21/12 | BTC | short | papel | ≈47.445,6 | ≈48.185,9 | ≈44.178,3 | — | 4,41R | 4,41R | Stop | -1,00R | níveis do gráfico (aprox.) |
-| 21/12 | BTC | short | papel | ≈48.680 | ≈49.582,6 | ≈44.513 | — | 4,62R | 4,62R | Não acionado | 0R | níveis do gráfico (aprox.) |
+| 21/12 | BTC | long | papel | ≈44.624,2 | ≈44.126,2 | ≈47.984,5 | — | 6,75R | 6,75R | Alvo 1 | +6,75R | níveis do gráfico (aprox.); Jayson entrou 21/12 17h29; TP1 50% 18h06; parcial 21/12 23h47 (~30% restante); nova parcial 22/12 17h31 (≈46.401,3); TP1 48k atingido ~19h BRT, resto mira 55k |
+| 21/12 | BTC | short | papel | ≈47.445,6 | ≈48.185,9 | ≈44.178,3 | — | 4,41R | 4,41R | Stop | -1,00R | níveis do gráfico (aprox.); Jayson entrou ao vivo 22/12 18h17 ("I've taken this short", SL acima do topo ≈48.185,9); estopado na puxada até 48.466 (~19h BRT) |
+| 21/12 | BTC | short | papel | ≈48.680 | ≈49.582,6 | ≈44.513 | — | 4,62R | 4,62R | Aberto | 0R | níveis do gráfico (aprox.) |
 
-- Total no registro: 73 (Não acionado: 13; Aberto: 1; Alvo 1: 10; Alvo 2: 2; Stop: 35; Expirado: 8; Cancelado: 2; Ambíguo: 2)
-- Geral: 48 acionados (47 encerrados, 1 abertos); alvo 1: 26%; stop: 74%; R médio por setup: +0,58R; soma: +27,22R
+- Total no registro: 73 (Não acionado: 12; Aberto: 1; Alvo 1: 11; Alvo 2: 2; Stop: 35; Expirado: 8; Cancelado: 2; Ambíguo: 2)
+- Geral: 49 acionados (48 encerrados, 1 abertos); alvo 1: 27%; stop: 73%; R médio por setup: +0,68R; soma: +32,48R
 
 ### Sem níveis (não entram no R) — Jayson Casper
 
