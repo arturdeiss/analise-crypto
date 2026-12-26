@@ -128,6 +128,6 @@
 | 24/12 | SOL | long | 61,07 | 59,56 | 62,58 | 64,09 | 19h–20h | Alvo 1 (depois voltou à entrada em 25/12 e bateu o stop em 26/12) | +1,00R |
 | 24/12 | ETH | long | 1.557,38 | 1.542,47 | 1.572,29 | 1.587,2 | 20h–21h | Alvo 2 | +2,00R |
 | 25/12 | ETH | long | 1.577,05 | 1.525,64 | 1.628,46 | 1.679,87 | 01h–05h | Aberto | 0R |
-| 26/12 | ETH | long | 1.566,63 | 1.556,49 | 1.576,77 | 1.586,91 | 05h–06h | Aberto | 0R |
+| 26/12 | ETH | long | 1.566,63 | 1.556,49 | 1.576,77 | 1.586,91 | 05h–06h | Stop | -1,00R |
 
-- Flips (geral, separado do Placar principal): 125 acionados (123 encerrados, 2 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,04R; soma: -5,26R
+- Flips (geral, separado do Placar principal): 125 acionados (124 encerrados, 1 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,05R; soma: -6,26R
