@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 28/12 12:20. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 28/12 12:22. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -47,7 +47,7 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 11/12 | BTC | long | ≈45.010 | ≈43.700 | ≈51.695 | — | 5,10R | 5,10R | Cancelado | 0R | Cobra 14/12 09h59: tirou a ordem limite antes de acionar; espera long na linha mediana |
 | 15/12 | BTC | long | ≈44.209 | ≈43.370 | ≈45.838 | ≈51.766 | 1,94R | 9,01R | Alvo 1 | +1,94R | limite 44.209 (50%) 03h10 + 25% a mercado 03h14; TP1 45.838 batido 09h58 (30% realizado); alvo final ≈51.766 do gráfico; 16h27 próximo alvo 48.497 / 51.766; 15/12 21h15 saiu do restante no preço de entrada (zero a zero) |
 | 16/12 | BTC | long | ≈44.070,7 | ≈43.400 | — | — | — | — | Stop | -1,00R | a mercado 09h13 com 20% do tamanho (preço não postado; ≈ Binance); SL 43.400; Cobra: estopado 11h55, pequena perda |
-| 18/12 | ETH | short | ≈1.596,44 | ≈1.726,94 | ≈1.240,75 | — | 2,73R | 2,73R | Aberto | 0R | níveis do gráfico (aprox.) |
+| 18/12 | ETH | short | ≈1.596,44 | ≈1.726,94 | ≈1.240,75 | — | 2,73R | 2,73R | Aberto | 0R | níveis do gráfico (aprox.); 28/12 03h50 stop movido para a entrada e 10% realizado; 04h44 quer fechar boa parte no suporte ≈1.506 |
 | 22/12 | NEAR | long | ≈2,068 | ≈1,981 | ≈3,019 | — | 10,93R | 10,93R | Expirado | 0R | novo trade aberto 22/12 17h57–18h24 (🟢near); níveis do gráfico 1W/4h Binance (≈2,068 | SL ≈1,981 | TP ≈3,019) |
 | 25/12 | BTC | short | ≈51.706,84 | ≈53.153,39 | ≈44.411,49 | — | 5,04R | 5,04R | Não acionado | 0R | níveis do gráfico (aprox.) |
 
