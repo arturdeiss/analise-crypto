@@ -61,5 +61,6 @@
 | 25/12 11:37 | SOL | long | 61,07 | 61,14 | 62,58 | Stop | 0,00R |
 | 26/12 07:06 | ETH | long | 1.566,63 | 1.556,49 | 1.576,77 | Stop | -1,15R |
 | 26/12 22:22 | SOL | short | 59,93 | 59,86 | 100,89 | Stop | 0,00R |
+| 27/12 17:43 | ETH | long | 1.598,58 | 1.600,5 | 1.631,02 | Stop | -0,04R |
 
-- Reais (separado do Geral): 21 trades, 21 encerrados, soma -9,12R
+- Reais (separado do Geral): 22 trades, 22 encerrados, soma -9,16R
