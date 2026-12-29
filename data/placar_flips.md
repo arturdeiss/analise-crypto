@@ -130,6 +130,6 @@
 | 25/12 | ETH | long | 1.577,05 | 1.525,64 | 1.628,46 | 1.679,87 | 01h–05h | Stop | -1,00R |
 | 26/12 | ETH | long | 1.566,63 | 1.556,49 | 1.576,77 | 1.586,91 | 05h–06h | Stop | -1,00R |
 | 27/12 | ETH | long | 1.598,58 | 1.566,14 | 1.631,02 | 1.663,46 | 12h–13h | Stop | -1,00R |
-| 27/12 | SOL | short | 59,79 | 61,37 | 58,21 | 56,63 | 17h–21h | Alvo 1 | +1,00R |
+| 27/12 | SOL | short | 59,79 | 61,37 | 58,21 | 56,63 | 17h–21h | Alvo 1 (depois voltou à entrada em 28/12) | +1,00R |
 
 - Flips (geral, separado do Placar principal): 127 acionados (127 encerrados, 0 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,06R; soma: -7,26R
