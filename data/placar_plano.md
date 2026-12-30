@@ -41,6 +41,7 @@
 | Data | Ativo | Direção | Entrada | Stop | Alvo | Situação | Resultado R |
 |---|---|---|---|---|---|---|---|
 | — | ETH | long | 1.511,87 | 1.513,68 | 1.541,04 | Stop | -0,00R |
+| — | ETH | short | 1.549,46 | 1.588,64 | 1.508,78 | Aberto | — |
 | 16/11 11:34 | ETH | short | 1.812,15 | 1.850,72 | 1.711,08 | Stop | -1,03R |
 | 17/11 08:37 | SOL | short | 71,24 | 73,4998 | 67,41 | Stop | -1,00R |
 | 17/11 20:06 | TAO | short | 190,75 | 196,187 | 177,5 | Stop | -1,00R |
@@ -64,4 +65,4 @@
 | 27/12 17:43 | ETH | long | 1.598,58 | 1.600,5 | 1.631,02 | Stop | -0,04R |
 | 28/12 20:21 | SOL | short | 59,79 | 61,37 | 58,21 | Stop | +0,50R |
 
-- Reais (separado do Geral): 23 trades, 23 encerrados, soma -8,66R
+- Reais (separado do Geral): 24 trades, 23 encerrados, soma -8,66R
