@@ -247,6 +247,7 @@ function eventosT(){if(!L)return[];const out=[];
  for(const x of (L.plano||[])){const v=vv(x),ev=v.ev||{},nm=nomeT(x),og=origemT(x),rf=r=>(r>0?'+':'')+r.toFixed(2).replace('.',',')+'R',add=(t,tp,txt)=>{if(t!=null&&t<=Date.now())out.push({t,k:x.id+':'+tp,txt,tl:quando(t),tp})};
    if(ev.entrada!=null)add(ev.entrada,'abriu',`🎯 <b>Novo trade: ${nm}</b> aberto em ${fN(x.entrada)} (${og}) · stop ${fN(x.stop_inicial||x.stop)} · alvo ${fN(x.alvo1)}`);
    if(ev.be_move!=null)add(ev.be_move,'be',x.atingiu_1r?`↩️ <b>${nm}</b> atingiu +1R; stop movido para a entrada (${fN(x.stop_be||x.entrada)}). (${og})`:`↩️ <b>${nm}</b> stop movido para a entrada (${fN(x.stop_be||x.entrada)}). (${og})`);
+    if(ev.parcial!=null)add(ev.parcial,'parcial',`🎯 <b>${nm}</b> realizou parcial${x.parcial_pct!=null?' de '+fN(x.parcial_pct)+'%':''}${x.parcial_preco!=null?' em '+fN(x.parcial_preco):''}. (${og})`);
    if(x.final){const sx=x.saida!=null?` (saída ${fN(x.saida)})`:'',cl=x.r>=0?'g':'r';
     if(x.motivo==='stop_entrada'||/entrada/i.test(x.sit))add(ev.stop||ev.saida,'stop',`❌ <b>${nm}</b> stopou na entrada${sx}: <b class="${cl}">${rf(x.r)}</b>. (${og})`);
     else if(x.motivo==='stop'||/^Stop/i.test(x.sit))add(ev.stop||ev.saida,'stop',`❌ <b>${nm}</b> stopou${sx}: <b class="r">${rf(x.r)}</b>. (${og})`);
