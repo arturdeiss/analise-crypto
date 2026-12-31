@@ -1,6 +1,6 @@
 # Placar Discord
 
-Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 31/12 14:40. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
+Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os níveis do dia em que o setup apareceu (ou da data do setup, quando o post é posterior). Velas de 1h da Binance (5m em empate; ativos fora da Binance spot, como KAS, pela Gate.io) a partir das 12h de Brasília desse dia (ou da hora do post, quando conhecida), até 31/12 19:14. A entrada conta como acionada se o preço chegar a 0,1% dela, ou na hora em que o autor relatou o fill. Faixa de entrada conta pela borda tocada primeiro; stop em faixa, pelo mais largo. Níveis lidos só do gráfico entram com ≈ e a nota «níveis do gráfico (aprox.)». A coluna Modo é papel, salvo se o trade tiver sido copiado na BloFin. A coluna Autor mostra o que ele disse que fez, quando difere da mecânica. RR é o alvo teórico (não o resultado).
 
 ## Placar CobraTrades
 
@@ -146,8 +146,9 @@ Trades postados pela CobraTrades e pelo Jayson Casper desde 12/10/2026, com os n
 | 29/12 | BTC | long | papel | ≈48.187,7 | ≈47.826,9 | ≈49.493,7 | — | 3,62R | 3,62R | Stop | -1,00R | níveis do gráfico (aprox.) |
 | 30/12 | BTC | long | papel | ≈47.611,2 | ≈47.404,6 | ≈49.849,3 | — | 10,83R | 10,83R | Não acionado | 0R | níveis do gráfico (aprox.) |
 | 30/12 | BTC | long | papel | ≈48.376,4 | ≈47.869,7 | ≈51.352,8 | — | 5,87R | 5,87R | Alvo 1 | +5,87R | 14h56: sem as confirmações que queria; 15h26 entrou num long novo ≈48.335,9 (stop ≈47.897,5, alvo ≈49.867,7); 16h10 'looking really NOT good'; 17h34 saiu manualmente ('cut her loose'), sem preço informado, BTC ≈48.327 (≈0R) (níveis do gráfico, aprox.) |
+| 31/12 | BTC | long | papel | ≈47.380 | ≈46.370 | ≈55.500 | — | 8,04R | 8,04R | Não acionado | 0R | níveis do gráfico (aprox.) |
 
-- Total no registro: 87 (Não acionado: 8; Aberto: 2; Alvo 1: 12; Alvo 2: 2; Stop: 39; Expirado: 20; Cancelado: 2; Ambíguo: 2)
+- Total no registro: 88 (Não acionado: 9; Aberto: 2; Alvo 1: 12; Alvo 2: 2; Stop: 39; Expirado: 20; Cancelado: 2; Ambíguo: 2)
 - Geral: 55 acionados (53 encerrados, 2 abertos); alvo 1: 26%; stop: 74%; R médio por setup: +0,65R; soma: +34,36R
 
 ### Sem níveis (não entram no R) — Jayson Casper
