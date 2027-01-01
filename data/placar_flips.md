@@ -4,6 +4,10 @@
 
 | Data | Ativo | Direção | Entrada | Stop | Alvo 1 | Alvo 2 | Candle | Situação hoje | Resultado R |
 |---|---|---|---|---|---|---|---|---|---|
+| 01/01 | ETH | long | 1.593,09 | 1.585,29 | 1.600,89 | 1.608,69 | 00h–01h | Alvo 2 | +2,00R |
+| 01/01 | ETH | long | 1.593,12 | 1.586,55 | 1.599,69 | 1.606,26 | 02h–03h | Alvo 2 | +2,00R |
+| 01/01 | ETH | long | 1.615,29 | 1.585,29 | 1.645,29 | 1.675,29 | 05h–09h | Alvo 2 | +2,00R |
+| 01/01 | SOL | long | 60,78 | 59,44 | 62,12 | 63,46 | 05h–09h | Alvo 2 | +2,00R |
 | 27/10 | AAVE | long | 133,8 | 131,9 | 135,23 | 136,79 | 20h–21h | Alvo 2 | +1,57R |
 | 27/10 | HBAR | long | 0,07657 | 0,0758 | 0,07706 | 0,07754 | 22h–23h | Alvo 1 (depois voltou à entrada em 28/10 e bateu o stop em 28/10) | +0,64R |
 | 28/10 | ETH | short | 2.340 | 2.367,3 | 2.331,8 | 2.316,7 | 09h–10h | Alvo 1 (depois voltou à entrada em 28/10 e bateu o stop em 28/10) | +0,30R |
@@ -135,6 +139,7 @@
 | 30/12 | ETH | long | 1.581,72 | 1.569,43 | 1.594,01 | 1.606,3 | 08h–09h | Alvo 1 (depois voltou à entrada em 30/12 e bateu o stop em 30/12) | +1,00R |
 | 30/12 | ETH | long | 1.586,04 | 1.570,97 | 1.601,11 | 1.616,18 | 11h–12h | Stop | -1,00R |
 | 30/12 | ETH | long | 1.580,25 | 1.555,27 | 1.605,23 | 1.630,21 | 19h–20h | Alvo 2 | +2,00R |
-| 31/12 | ETH | long | 1.596,23 | 1.579,49 | 1.612,97 | 1.629,71 | 18h–19h | Aberto | 0R |
+| 31/12 | ETH | long | 1.596,23 | 1.579,49 | 1.612,97 | 1.629,71 | 18h–19h | Alvo 1 | +1,00R |
+| 31/12 | SOL | long | 60,16 | 59,44 | 60,88 | 61,6 | 23h–00h | Alvo 1 | +1,00R |
 
-- Flips (geral, separado do Placar principal): 132 acionados (131 encerrados, 1 abertos); alvo 1: 46%; stop: 54%; R médio por setup: -0,05R; soma: -6,26R
+- Flips (geral, separado do Placar principal): 137 acionados (137 encerrados, 0 abertos); alvo 1: 48%; stop: 52%; R médio por setup: +0,03R; soma: +3,74R
