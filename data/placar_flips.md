@@ -141,5 +141,7 @@
 | 01/01 | ETH | long | 1.593,12 | 1.586,55 | 1.599,69 | 1.606,26 | 02h–03h | Alvo 2 | +2,00R |
 | 01/01 | ETH | long | 1.615,29 | 1.585,29 | 1.645,29 | 1.675,29 | 05h–09h | Stop | -1,00R |
 | 01/01 | SOL | long | 60,78 | 59,44 | 62,12 | 63,46 | 05h–09h | Stop | -1,00R |
+| 01/01 | ETH | short | 1.539,56 | 1.630,41 | 1.448,71 | 1.357,86 | 17h–21h | Aberto | 0R |
+| 01/01 | SOL | short | 57,76 | 61,34 | 54,18 | 50,6 | 17h–21h | Aberto | 0R |
 
-- Flips (geral, separado do Placar principal): 137 acionados (137 encerrados, 0 abertos); alvo 1: 47%; stop: 53%; R médio por setup: -0,02R; soma: -2,26R
+- Flips (geral, separado do Placar principal): 139 acionados (137 encerrados, 2 abertos); alvo 1: 47%; stop: 53%; R médio por setup: -0,02R; soma: -2,26R
